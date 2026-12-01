@@ -5,7 +5,7 @@ This grant covers source delivery in this fork under its existing repository and
 ## Allowed actions
 
 - Select open, unparked issues in this fork within approved scope. Record missing binary acceptance criteria and retire issues only with evidence of their disposition.
-- Prepare fork-only source, tests and documentation and deliver them through a PR to this fork under the [repository guidance](../AGENTS.md). Work meant for upstream may be prepared on a fork branch based on upstream `main`. Follow the repository's ownership, admission and stop conditions.
+- Prepare fork-only source, tests and documentation on a branch from this fork's `main` and deliver them through a PR to this fork under the [repository guidance](../AGENTS.md). Work meant for upstream may be prepared on a separate fork branch based on upstream `main`, then handed over; never open a PR from such a branch into this fork's `main`. Follow the repository's ownership, admission and stop conditions.
 - Require a completed hosted Codex review and the [grant-verify](../.github/workflows/grant-verify.yml) check when it applies on the exact PR head. Hold for missing or failed required evidence or open blocking findings, including where GitHub provides no branch protection. When repository policy and the drain contract permit agent merge, use the repository's required merge with an exact-head match.
 
 ## Live work and stop conditions
@@ -18,4 +18,4 @@ This grant covers source delivery in this fork under its existing repository and
 
 ## Owner decisions
 
-On 2026-12-01 Chris chose **“Include them fully”**, approving this repository for the source-only grant. Verdict `4e7e037e-0428-4c51-8e8d-02cf8e632013`. A fresh Oracle then scoped it to fork-only work on this fork's `main`, inside that approval.
+On 2026-12-01 Chris chose **“Include them fully”**, approving this repository for the source-only grant. Verdict `4e7e037e-0428-4c51-8e8d-02cf8e632013`. A fresh Oracle then placed the grant on this fork's `main`, allowing fork-branch preparation (including upstream-bound branches based on upstream `main`) while opening or updating upstream PRs stays with the owner's existing route, inside that approval.
